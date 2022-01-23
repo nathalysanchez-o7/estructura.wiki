@@ -20,5 +20,12 @@ vehículos, las carreteras, los aviones, etc.).
 3-Estructuras abovedadas: Son estructuras formadas por arcos y bóvedas que permiten cubrir espacios mayores y aumentar los huecos en las estructuras. Los arcos y las bóvedas están formados por piezas denominadas dovelas que trabajan resistiendo las fuerzas que reciben y transmiten, llamadas empujes, mediante esfuerzos de compresión.
 -ejemplos: Arcos, Bóvedas, Cúpulas, etc.
 
-4-Estructuras de armazón:Son estructuras constituidas por una sucesión de elementos horizontales (vigas) y verticales (soportes y pilares) que forman una trama plana, denominada pórtico. Los pórticos son entramados planos o superficiales que forman las estructuras volumétricas mediante elementos de unión con otros pórticos planos.
+4-Estructuras de armazón: Son estructuras constituidas por una sucesión de elementos horizontales (vigas) y verticales (soportes y pilares) que forman una trama plana, denominada pórtico. Los pórticos son entramados planos o superficiales que forman las estructuras volumétricas mediante elementos de unión con otros pórticos planos.
+ejemplos: torres del tendido eléctrico, grúas, soportes de antenas, puentes de hierro, etc.
+
+5-Estructuras trianguladas: Son estructuras formadas por elementos lineales de poca sección denominadas barras que crean superficies estructurales planas o tridimensionales mediante la repetición de formas triangulares. Las uniones entre barras normalmente no son rígidas para evitar rigideces perjudiciales, sin embargo, sin que exista la posibilidad de que las barras se deformen, los triángulos que forman la pieza base de las estructuras son indeformables.
+ejemplos: puentes, grúas o cubiertas de edificios cerchas.
+
+6-Estructuras colgantes: Se basan en empleo de elementos tipo cable o cuerda, denominados tirantes; que funcionan únicamente a tracción y sirven para sustentar otros elementos. Es la estructura típica de los puentes colgantes.
+ejemplos: Puente peatonal en Valadares, Puente colgante de madera en Cangas de Onís,uente peatonal colgante en Leiro, etc.
 
